@@ -1,16 +1,15 @@
-## Hi there 👋
+# Popko IPTV
 
-<!--
-**popkoiptv/popkoiptv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An IPTV player for Apple TV, iPhone, iPad, Mac, Apple Watch and Fire TV.
 
-Here are some ideas to get you started:
+Add the IPTV subscription you already have (Xtream login, M3U link or portal) and Popko organizes live TV, the guide, your movies and series, like real TV. Popko doesn't sell or provide any channels or subscriptions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Website: https://popkoiptv.com/
+
+App Store: https://apps.apple.com/ca/app/popko-iptv/id6834854004
+
+Amazon Appstore: https://www.amazon.com/dp/B0HRQTX7DT
+
+Made in Quebec by Laurentiu Vlad Mitric (https://vlavlastudio.com/en/). Support: support@popkoiptv.com
+
+The app's source code isn't published here.
